@@ -2,6 +2,8 @@
 
 Forest Cycle brings a Day/Night cycle to Warrior Cats: Clans of the Forest. The sun and moon gradually move across the sky in a 24-minute day that moves from day, twilight, night and dawn. In an optional Detail mode, the shadows of the forest follow the path of the light from sun or moon.
 
+<img width="1200" height="666" alt="image" src="https://github.com/user-attachments/assets/726b0db0-5b37-48e5-8c61-d12fe8a40bdb" />
+
 ## Install
 
 With the game closed and UE4SS already working, extract the ForestCycle folder into Wrc/Binaries/Win64/ue4ss/Mods. Check that ForestCycle/Scripts/main.lua and ForestCycle/enabled.txt sit directly inside the mod folder at their respective paths. Back up any earlier ForestCycle folder before replacing it.
