@@ -10,9 +10,13 @@ With the game closed and UE4SS already working, extract the ForestCycle folder i
 
 Open Settings → Gameplay → Night and day cycle. Detail mode is reccomended and adds directional light that affects shadows. Basic mode runs the cycle with less light effects and the original shadow direction. Off releases the lighting override and restores permanent daytime.
 
-## Improvements
+## Known issues (upd 31.12.26)
 
-I'm still finessing the colours – the mod was tested in ThunderClan territory and the different light overrides might look a little odd. Feedback more than welcome. 
+- I'm still finessing the colours – the mod was tested in ThunderClan territory and the different light overrides might look a little odd. Feedback more than welcome. 
+- One tester reported it didn't work for them, looking into it.
+- Want to add a perma-night mode.
+
+## Improvements
 
 During Night the mod hides the sunlight effect on loaded sunning spots. Dawn restores the components changed for Night. This applies to newly approached spots. An interaction already underway can finish.
 
